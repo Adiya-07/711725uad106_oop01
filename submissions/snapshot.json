@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:18:51Z",
+  "generated_at": "2026-12-17T10:19:14Z",
   "installation_id": "6763d2de-c60b-4ae2-9698-561adb724d8f",
   "integrity_flags": [],
-  "log_head_hash": "e84757d944408eb0df975fb1f53dffc7a25132f242967388f5fc0e053dc5c291",
-  "log_head_seq": 119,
-  "previous_commit": "49b1d7f1e01594a634f46115379f4345e13ac1f9",
-  "previous_snapshot_hash": "0cb77906dff00623b65599a9ed4c94838bad69523f057bb6cac56c9c6092d191",
+  "log_head_hash": "da6055e80c7f4646552faefdea0416ac244c5c8052306d168fbdec67781db3e3",
+  "log_head_seq": 120,
+  "previous_commit": "3ac13b3cb6a2ec8995c15b2fb6e62c0b8972c0e8",
+  "previous_snapshot_hash": "8ab97bd05a2ee6f65e20f4c5cc1521022f9ed148c1fae2bb357277bf5283a652",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "093f6297-172a-42e1-a93c-129de9777a8e",
+  "snapshot_id": "e9e98251-b922-4919-aec8-0b87f80ab512",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -820,18 +820,21 @@
           },
           {
             "activity_id": "m6-version",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 2,
+        "activities_passed": 3,
         "activities_total": 17,
         "best_assessment": null,
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 417
+    "xp_total": 422
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
@@ -853,6 +856,7 @@
     "work/m5-dunder-methods/m5-linked-list.py",
     "work/m5-dunder-methods/m5-playlist.py",
     "work/m5-dunder-methods/m5-vector.py",
-    "work/m6-advanced/m6-fix-default.py"
+    "work/m6-advanced/m6-fix-default.py",
+    "work/m6-advanced/m6-version.py"
   ]
 }
