@@ -1,7 +1,8 @@
-class Book:
+from item import Item
+
+class Book(Item):
     def __init__(self, title, author, copies=1):
-        self.title = title
-        self.author = author
+        super().__init__(title, author)
         self._copies = copies
 
     @property
@@ -24,3 +25,6 @@ class Book:
     def from_line(cls, line):
         title, author, copies = line.split(";")
         return cls(title, author, int(copies))
+
+    def loan_days(self):
+        return 14
